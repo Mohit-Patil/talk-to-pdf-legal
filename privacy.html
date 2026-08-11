@@ -23,13 +23,20 @@
   <article>
     <div class="eyebrow">TALK TO PDF</div>
     <h1>Privacy Policy</h1>
-    <p>Effective August 1, 2026</p>
+    <p>Effective August 11, 2026</p>
 
     <h2>Privacy at a glance</h2>
     <p>Talk to PDF has no advertising, no account requirement, and no cross-app tracking. Your document library is stored inside the app on your device.</p>
 
     <h2>Document processing</h2>
-    <p>PDF reading, text extraction, OCR, editing, and search run on your device. Apple Intelligence answers also run on-device when supported. If you allow cloud answers, the PDF file stays on your device while your question and up to six selected page excerpts are temporarily processed by the Talk to PDF service and Amazon Bedrock. A short PDF may contribute most of its extracted text. Camera access is requested only when you choose a scanning feature.</p>
+    <p>PDF reading, text extraction, OCR, editing, and search run on your device. Apple Intelligence answers also run on-device when supported. Camera access is requested only when you choose a scanning feature.</p>
+
+    <h2>Cloud AI and third-party sharing</h2>
+    <p>Cloud AI is optional. Before the first cloud-assisted answer, Talk to PDF asks for explicit permission inside the app. If you tap <strong>Allow &amp; Send to AWS</strong>, the app sends your question, document title and page count, and up to six relevant page-text excerpts (up to 18,000 characters) over HTTPS to a Talk to PDF gateway hosted by Amazon Web Services, Inc. (AWS), then to Amazon Bedrock, AWS’s third-party AI service. A short PDF may contribute most of its extracted text. The PDF file itself is never uploaded.</p>
+    <p>Our AWS gateway also receives a random anonymous app identifier and an Apple App Attest security proof to verify the app installation, check subscription status, and enforce the usage allowance. Those identifiers are not included in the AI prompt.</p>
+
+    <h2>How cloud data is used and protected</h2>
+    <p>AWS processes the question and selected excerpts only to generate and return the answer you requested. Talk to PDF does not use document content for advertising, tracking, profiling, or model training. We require AWS and every service provider with access to this data to use it only for the requested service and provide the same or equal protection described in this policy. Amazon Bedrock’s model provider does not receive access to prompts or responses. See <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html">Amazon Bedrock data protection</a>.</p>
 
     <h2>Purchases</h2>
     <p>Payments are processed by Apple. RevenueCat receives an anonymous app identifier and purchase history to validate purchases, unlock Pro features, and provide aggregate subscription analytics. RevenueCat does not receive your PDF files or document text, and Talk to PDF does not use purchase information for tracking.</p>
@@ -38,10 +45,11 @@
     <p>PostHog receives anonymous product-interaction events, app performance information, and crash diagnostics so we can improve reliability and understand which features are useful. A 10% sample of sessions may be recorded with all images and text inputs masked; PDF, chat, tool, and Smart Tool workspaces are additionally hidden. Filenames, PDF text, questions, answers, form values, passwords, and file paths are never sent to PostHog. IP-based geolocation is disabled. This data is not used for advertising or cross-app tracking.</p>
 
     <h2>Storage and deletion</h2>
-    <p>Imported documents, generated files, PDF conversations, and Form Vault values remain on this device. Cloud requests and responses are not stored by Talk to PDF, and production Amazon Bedrock is configured for zero data retention. Delete an imported document from its Library swipe action or context menu to remove its local copy. Deleting the app removes its local data. Apple and RevenueCat may retain purchase records as required to provide purchases and meet legal obligations.</p>
+    <p>Imported documents, generated files, PDF conversations, and Form Vault values remain on this device. The Talk to PDF gateway does not log or store cloud questions, selected excerpts, or answers and does not enable prompt caching. Amazon Bedrock handles request data under the AWS data-retention mode configured for the service; inputs and outputs are not used to train AWS or third-party models. See <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html">Amazon Bedrock data retention</a>.</p>
+    <p>Delete an imported document from its Library swipe action or context menu to remove its local copy. Deleting the app removes its local data. Apple and RevenueCat may retain purchase records as required to provide purchases and meet legal obligations.</p>
 
     <h2>Your choices</h2>
-    <p>You decide which files to import, when to use the camera, and whether selected text may be used for cloud-assisted answers. Talk to PDF works on-device when possible and asks before using secure cloud help. On devices without on-device answer support, cloud help is used only with your permission. You can review or revoke this permission from More and manage or cancel subscriptions from your Apple Account settings.</p>
+    <p>You decide which files to import, when to use the camera, and whether document text may be sent to AWS for Cloud AI. If you do not allow it, the pending question stays on your device and Talk to PDF uses an on-device or local-text result. Cloud AI permission applies to future cloud-assisted answers until you revoke it from More → Privacy Policy → Reset cloud permission. You can manage or cancel subscriptions from your Apple Account settings.</p>
 
     <h2>Contact</h2>
     <p>For privacy questions, email <a href="mailto:contact@arkaledge.com">contact@arkaledge.com</a>.</p>
